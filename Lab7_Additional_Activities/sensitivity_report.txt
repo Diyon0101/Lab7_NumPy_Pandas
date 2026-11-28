@@ -1,0 +1,14 @@
+Exercise 3: Statistical Robustness & Sensitivity Report
+Student: De Leon (TUPM-25-5554) | Seed: 255554 | Bootstrap Repetitions: 240
+Selected Features: ['feat_43', 'feat_174', 'feat_288', 'feat_309', 'feat_417']
+Largest Change in |Fail - Pass| Mean Difference: 0.001266
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+Summary by Feature:
+- feat_43: avail_diff=-0.5124 [95% CI: -1.5488, 0.6272] (rank 2) | imputed_diff=-0.5111 [95% CI: -1.6227, 0.5677] (rank 2)
+- feat_174: avail_diff=0.0106 [95% CI: -0.0022, 0.0220] (rank 3) | imputed_diff=0.0106 [95% CI: -0.0009, 0.0238] (rank 3)
+- feat_288: avail_diff=0.0003 [95% CI: -0.0002, 0.0008] (rank 5) | imputed_diff=0.0003 [95% CI: -0.0002, 0.0008] (rank 5)
+- feat_309: avail_diff=0.0024 [95% CI: -0.0020, 0.0073] (rank 4) | imputed_diff=0.0024 [95% CI: -0.0025, 0.0069] (rank 4)
+- feat_417: avail_diff=-0.6938 [95% CI: -1.4282, 0.1553] (rank 1) | imputed_diff=-0.6926 [95% CI: -1.3907, 0.2313] (rank 1)
